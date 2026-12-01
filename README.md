@@ -1,2 +1,1 @@
-FGHJKL123
-GH3JK43,L56
+Azamatov Argen
